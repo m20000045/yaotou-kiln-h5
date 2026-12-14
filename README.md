@@ -13,6 +13,8 @@
 - 网页：https://m20000045.github.io/yaotou-kiln-h5/
 - 扫码：`yaotou-kiln-h5-qr.png`
 
+![扫码打开《72道窑火》](yaotou-kiln-h5-qr.png)
+
 Swiper 和 GSAP 已放在 `vendor/` 中。用户提供的尧头窑实拍图和文创贴图保存在本地，并已转换、压缩为 WebP；第三屏的工序参考照片来自 Wikimedia Commons，需联网加载，且均明确标注为非尧头窑现场照片。淘洗步骤暂保留本地工序示意，避免用不匹配的照片代替。示例 MP4 仅作体验参考，没有作为页面视频嵌入。
 
 ## 体验窑变
