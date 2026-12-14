@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191511">
+  <meta name="description" content="《72道窑火》——一捧渭北坩土，烧出千年黑瓷。走进尧头窑，生成属于你的数字窑变。">
+  <title>72道窑火 · 尧头窑黑瓷</title>
+  <link rel="preload" as="image" href="assets/photos/kiln-wall.webp">
+  <link rel="preload" as="image" href="assets/photos/blackware-vase.webp">
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/swiper-bundle.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="h5-stage" aria-label="72道窑火，尧头窑黑瓷互动体验">
+    <div class="stage-grain" aria-hidden="true"></div>
+    <div class="page-mark" aria-hidden="true"><span>YAO</span><i></i><span>TOU</span></div>
+
+    <div class="swiper story-swiper">
+      <div class="swiper-wrapper">
+        <section class="swiper-slide scene scene-cover" aria-label="封面">
+          <img class="cover-image" src="assets/photos/kiln-wall.webp" alt="" fetchpriority="high">
+          <div class="cover-shade" aria-hidden="true"></div>
+          <div class="cover-copy">
+            <p class="eyebrow eyebrow-light" data-animate>陕西澄城 · 尧头窑</p>
+            <h1 data-animate><span class="title-number">72</span><span class="title-characters">道窑火</span></h1>
+            <p class="cover-subtitle" data-animate>一捧渭北坩土<br>烧出千年黑瓷。</p>
+            <button class="button button-gold" type="button" data-next data-animate>
+              <span>点火 · 走进尧头窑</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="cover-foot" data-animate>
+            <span>一器一世界</span>
+            <span class="cover-scroll"><i></i> 向上滑动</span>
+          </div>
+        </section>
+
+        <section class="swiper-slide scene scene-earth" aria-label="尧头窑与渭北坩土">
+          <div class="scene-heading" data-animate>
+            <span class="scene-index">01 / FROM THE EARTH</span>
+            <span class="scene-rule"></span>
+          </div>
+          <div class="earth-layout">
+            <div class="earth-photo photo-frame" data-animate>
+              <img src="assets/photos/village-gate.webp" alt="尧头窑村落入口实拍">
+              <span class="photo-caption">澄城 · 尧头窑</span>
+              <button class="photo-open" type="button" data-photo="gate" aria-label="查看尧头窑村口实拍解说">↗</button>
+            </div>
+            <div class="earth-copy" data-animate>
+              <p class="eyebrow">从一方土地开始</p>
+              <h2>渭北的土，<br>记得火的形状。</h2>
+              <p>在陕西澄城尧头，坩土入窑成器。窑址、老村与手艺在同一片土地上延续，黑瓷也因此有了自己的温度。</p>
+              <div class="insight-strip">
+                <span class="insight-label">年轻人的目光</span>
+                <span><b>28%</b>　18–24 岁</span>
+                <span><b>36%</b>　25–34 岁</span>
+                <small>数据来源：尧头窑数据洞察报告</small>
+              </div>
+            </div>
+          </div>
+          <span class="scene-footnote">从遥远的窑火，到身边的日常。</span>
+        </section>
+
+        <section class="swiper-slide scene scene-history" aria-label="尧头窑的历史">
+          <div class="scene-heading" data-animate>
+            <span class="scene-index">02 / FIRE THROUGH TIME</span>
+            <span class="scene-rule"></span>
+          </div>
+          <div class="history-copy" data-animate>
+            <p class="eyebrow">千年窑火 · 一脉相承</p>
+            <h2>火没断过，<br><em>只是少有人看见。</em></h2>
+            <p>从古窑烧造到今天的非遗传承，尧头窑把渭北的土，烧成一段仍在继续的日常。</p>
+          </div>
+          <div class="history-photo photo-frame" data-animate>
+            <img src="assets/photos/old-village.webp" alt="尧头窑老村与窑址实拍">
+            <span class="photo-caption">古窑遗址 · 澄城尧头</span>
+            <button class="photo-open" type="button" data-photo="village" aria-label="查看尧头窑老村实拍解说">↗</button>
+          </div>
+          <div class="timeline" data-animate>
+            <div class="timeline-item"><i>唐</i><b></b><span>窑火初兴</span></div>
+            <div class="timeline-item"><i>宋元</i><b></b><span>窑场连片</span></div>
+            <div class="timeline-item"><i>明清</i><b></b><span>黑瓷远销</span></div>
+            <div class="timeline-item"><i>2006</i><b></b><span>列入国家级非遗</span></div>
+          </div>
+          <span class="scene-footnote">从窑口走来的，不只是旧时光。</span>
+        </section>
+
+        <section class="swiper-slide scene scene-craft" aria-label="黑瓷制作工序互动">
+          <div class="scene-heading" data-animate>
+            <span class="scene-index">03 / THE HANDS BEHIND THE FIRE</span>
+            <span class="scene-rule"></span>
+          </div>
+          <div class="craft-intro" data-animate>
+            <p class="eyebrow">泥与火之间</p>
+            <h2>一道一道，<br>把时间做成器。</h2>
+          </div>
+          <div class="craft-showcase" data-animate>
+            <figure class="craft-stage-photo photo-frame" role="tabpanel" aria-labelledby="craft-stage-title" id="craft-stage-panel">
+              <img src="assets/photos/old-village.webp" alt="尧头窑老村实拍，工序故事参考画面" class="craft-stage-image">
+              <a class="photo-caption craft-stage-caption">尧头窑老村 · 实拍</a>
+              <button class="photo-open" type="button" data-photo="village" aria-label="放大查看当前工序配图">↗</button>
+            </figure>
+            <div class="craft-stage-copy">
+              <span class="craft-stage-count" aria-live="polite">STEP 01 / 12</span>
+              <h3 id="craft-stage-title">选土认料</h3>
+              <p class="craft-note" aria-live="polite">从认识当地坩土开始，观察土色、颗粒与杂质，再按器物需要筛选配料。土性，是一只器的起点。</p>
+            </div>
+          </div>
+          <div class="craft-details" data-animate>
+            <div class="craft-tabs" role="tablist" aria-label="选择十二道制陶体验步骤">
+              <button type="button" role="tab" aria-selected="true" aria-controls="craft-stage-panel" data-craft="0"><small>01</small>选土</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="1"><small>02</small>淘洗</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="2"><small>03</small>练泥</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="3"><small>04</small>拉坯</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="4"><small>05</small>修坯</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="5"><small>06</small>刻饰</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="6"><small>07</small>阴干</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="7"><small>08</small>素烧</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="8"><small>09</small>施釉</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="9"><small>10</small>装窑</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="10"><small>11</small>烧成</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="craft-stage-panel" data-craft="11"><small>12</small>出窑</button>
+            </div>
+            <p class="craft-process-note">网络资料图均非尧头窑实拍；淘洗暂无匹配的开放授权照片，保留工序示意。实际工艺会因窑场与作品而异。</p>
+          </div>
+          <span class="scene-footnote">手艺不是一句话，是每一次亲手完成。</span>
+        </section>
+
+        <section class="swiper-slide scene scene-objects" aria-label="尧头窑黑瓷文创">
+          <div class="scene-heading" data-animate>
+            <span class="scene-index">04 / MADE FOR EVERYDAY</span>
+            <span class="scene-rule"></span>
+          </div>
+          <div class="objects-heading" data-animate>
+            <p class="eyebrow">粗瓷新器</p>
+            <h2>让黑瓷，<br>回到日常。</h2>
+            <p>千年黑瓷，上新桌面。把窑火带回生活里。</p>
+          </div>
+          <div class="swiper product-swiper" data-animate>
+            <div class="swiper-wrapper">
+              <article class="swiper-slide product-card">
+                <div class="product-art"><img src="assets/products/incense-holder.webp" alt="黑瓷香插文创贴图"></div>
+                <div class="product-caption"><span class="product-number">01 / 04</span><h3>黑瓷香插</h3><p>一缕清香，留住窑火余温。</p></div>
+              </article>
+              <article class="swiper-slide product-card">
+                <div class="product-art"><img src="assets/products/cup-rest.webp" alt="黑瓷杯托文创贴图"></div>
+                <div class="product-caption"><span class="product-number">02 / 04</span><h3>黑瓷杯托</h3><p>杯盏落定，让日常慢一点。</p></div>
+              </article>
+              <article class="swiper-slide product-card">
+                <div class="product-art"><img src="assets/products/jewelry-dish.webp" alt="黑瓷首饰收纳盘文创贴图"></div>
+                <div class="product-caption"><span class="product-number">03 / 04</span><h3>首饰收纳盘</h3><p>把珍藏的小物，放进一方窑色。</p></div>
+              </article>
+              <article class="swiper-slide product-card">
+                <div class="product-art"><img src="assets/products/mini-candle.webp" alt="黑瓷迷你烛台文创贴图"></div>
+                <div class="product-caption"><span class="product-number">04 / 04</span><h3>迷你烛台</h3><p>一盏微光，照见手作的温度。</p></div>
+              </article>
+            </div>
+            <div class="product-pagination"></div>
+          </div>
+          <div class="product-controls" data-animate>
+            <button class="product-prev" type="button" aria-label="上一个文创产品">←</button>
+            <span>左右滑动，看看窑火的新模样</span>
+            <button class="product-next" type="button" aria-label="下一个文创产品">→</button>
+          </div>
+          <button class="product-cta" type="button" data-go="5" data-animate>带一件新器 · 体验数字窑变 <span>→</span></button>
+          <span class="scene-footnote">黑瓷文创 · 让非遗成为生活的一部分</span>
+        </section>
+
+        <section class="swiper-slide scene scene-kiln" aria-label="输入兑换码，开启数字窑变">
+          <img class="interactive-image" src="assets/photos/kiln-chamber.webp" alt="尧头窑窑洞内部实拍">
+          <div class="interactive-shade" aria-hidden="true"></div>
+          <canvas class="kiln-embers" aria-hidden="true"></canvas>
+          <div class="interactive-copy">
+            <div class="scene-heading" data-animate>
+              <span class="scene-index">05 / YOUR OWN KILN CHANGE</span>
+              <span class="scene-rule"></span>
+            </div>
+            <p class="eyebrow eyebrow-light" data-animate>实体窑火 × 数字窑变</p>
+            <h2 data-animate>把你的火，<br><em>点进这只器。</em></h2>
+            <p class="interactive-description" data-animate>每件联名文创都附有体验码。输入它，让数字窑火为你烧出一枚独一无二的纹样。</p>
+            <div class="kiln-readout" data-animate>
+              <div><span class="kiln-temp" aria-live="polite">26</span><span class="kiln-unit">°C</span><small class="kiln-state">窑门未开</small></div>
+              <div class="kiln-meter"><i></i></div>
+            </div>
+            <form class="code-form" data-animate novalidate>
+              <label for="redemption-code">专属兑换码</label>
+              <div class="code-input-wrap">
+                <input id="redemption-code" name="code" type="text" inputmode="text" autocomplete="off" maxlength="24" placeholder="输入文创附赠兑换码" aria-describedby="code-hint code-error">
+                <button class="code-submit" type="submit"><span>入窑</span><span aria-hidden="true">↗</span></button>
+              </div>
+              <p id="code-hint" class="code-hint">没有兑换码？<button type="button" class="fill-demo-code">随机体验一窑</button></p>
+              <p id="code-error" class="code-error" role="status" aria-live="polite"></p>
+            </form>
+            <p class="demo-note" data-animate>体验版可输入任意文字生成专属纹样；正式兑换请接入服务端核验。</p>
+          </div>
+          <span class="scene-footnote scene-footnote-light">入窑一色 · 出窑万彩</span>
+        </section>
+
+        <section class="swiper-slide scene scene-visit" aria-label="来尧头窑，看真窑">
+          <div class="scene-heading" data-animate>
+            <span class="scene-index">06 / COME SEE THE REAL KILN</span>
+            <span class="scene-rule"></span>
+          </div>
+          <div class="visit-heading" data-animate>
+            <p class="eyebrow">下一次，去现场</p>
+            <h2>来一趟，<br><em>把窑火看全。</em></h2>
+            <p>让屏幕里的火，成为脚下真实的一段路。</p>
+          </div>
+          <div class="visit-ticket" data-animate>
+            <div class="ticket-top">
+              <span>尧头窑文化旅游生态园区</span>
+              <span>VISIT · CHENGCHENG</span>
+            </div>
+            <div class="ticket-main">
+              <div class="ticket-photo photo-frame">
+                <img src="assets/photos/village-courtyard.webp" alt="尧头窑古村落实拍">
+                <button class="photo-open" type="button" data-photo="courtyard" aria-label="查看尧头窑古村实拍解说">↗</button>
+              </div>
+              <div class="ticket-facts">
+                <p><small>地址</small><strong>陕西 · 渭南 · 澄城尧头镇</strong></p>
+                <p><small>看点</small><strong>古窑遗址 · 老村 · 黑瓷手作</strong></p>
+                <p><small>出发前</small><strong>开放与体验信息请以景区为准</strong></p>
+              </div>
+            </div>
+            <div class="ticket-stub">
+              <span>把这枚数字窑变带回现实</span>
+              <button type="button" class="ticket-copy">复制景区名称</button>
+            </div>
+          </div>
+          <div class="visit-note" data-animate>
+            <span>一座窑</span><i></i><span>一段路</span><i></i><span>一件亲手做的器</span>
+          </div>
+          <span class="scene-footnote">出发前请核实景区开放、交通及手作预约信息。</span>
+        </section>
+
+        <section class="swiper-slide scene scene-ending" aria-label="尧头窑宣传尾页">
+          <img class="ending-image" src="assets/photos/kiln-wall.webp" alt="" aria-hidden="true">
+          <div class="ending-shade" aria-hidden="true"></div>
+          <div class="ending-copy">
+            <div class="scene-heading" data-animate>
+              <span class="scene-index">07 / THE FIRE GOES ON</span>
+              <span class="scene-rule"></span>
+            </div>
+            <p class="eyebrow eyebrow-light" data-animate>尧头窑 · 黑瓷烧制技艺</p>
+            <h2 data-animate>一捧渭北坩土，<br><em>烧出千年黑瓷。</em></h2>
+            <p class="ending-description" data-animate>一窑火，烧过千年。<br>下一次点火，等你一起。</p>
+            <div class="ending-seal" data-animate aria-label="尧头窑印章"><span>尧头</span><span>窑</span></div>
+            <div class="ending-tags" data-animate>#72道窑火　#尧头窑黑瓷　#粗瓷新器</div>
+            <div class="ending-actions" data-animate>
+              <button type="button" class="button button-gold" data-restart>重新点火</button>
+              <button type="button" class="button button-outline" data-save-result>保存我的窑变图</button>
+            </div>
+          </div>
+          <span class="scene-footnote scene-footnote-light">《72道窑火》尧头窑非遗新生计划 · 概念 H5</span>
+        </section>
+      </div>
+    </div>
+
+    <nav class="page-dots" aria-label="页面导航">
+      <button type="button" aria-label="第 1 屏：封面" aria-current="true"></button>
+      <button type="button" aria-label="第 2 屏：尧头窑"></button>
+      <button type="button" aria-label="第 3 屏：窑火历史"></button>
+      <button type="button" aria-label="第 4 屏：制作工序"></button>
+      <button type="button" aria-label="第 5 屏：文创产品"></button>
+      <button type="button" aria-label="第 6 屏：数字窑变"></button>
+      <button type="button" aria-label="第 7 屏：到访尧头窑"></button>
+      <button type="button" aria-label="第 8 屏：窑火不息"></button>
+    </nav>
+
+    <div class="kiln-flash" aria-hidden="true">
+      <canvas class="flash-embers"></canvas>
+      <span class="kiln-flash-glow"></span>
+      <span class="kiln-flash-text">窑火正盛</span>
+    </div>
+
+    <section class="result-layer" hidden role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <div class="result-backdrop" data-close-result></div>
+      <div class="result-panel">
+        <button class="result-close" type="button" aria-label="关闭窑变结果" data-close-result>×</button>
+        <p class="eyebrow">ONE CODE · ONE KILN</p>
+        <h2 id="result-title">一炉一窑灵，专属出窑。</h2>
+        <p class="result-product"></p>
+        <figure class="spirit-result">
+          <div class="spirit-art">
+            <img class="spirit-result-image" src="" alt="">
+          </div>
+          <figcaption class="spirit-result-caption">
+            <span class="spirit-result-name"></span>
+            <span class="spirit-result-detail"></span>
+          </figcaption>
+        </figure>
+        <div class="result-reference">
+          <img src="assets/photos/blackware-vase.webp" alt="尧头窑黑瓷实拍参考">
+          <span>原创窑灵灵感来自<br><b>尧头窑黑瓷实拍</b></span>
+          <button type="button" class="photo-open" data-photo="ware" aria-label="查看窑灵灵感黑瓷实拍">↗</button>
+        </div>
+        <canvas class="result-canvas" width="1080" height="1440" aria-label="根据专属兑换码生成的一款 Q 版窑灵窑变图片"></canvas>
+        <div class="result-actions">
+          <button type="button" class="button button-gold result-save">保存窑变图</button>
+          <button type="button" class="button button-outline result-share">分享给朋友</button>
+        </div>
+        <p class="result-tip" aria-live="polite">一码一炉：同一体验码总会烧出同一位窑灵。</p>
+      </div>
+    </section>
+
+    <section class="photo-viewer" hidden role="dialog" aria-modal="true" aria-labelledby="photo-title">
+      <button class="photo-viewer-backdrop" type="button" data-close-photo aria-label="关闭实拍解说"></button>
+      <div class="photo-viewer-panel">
+        <button class="photo-viewer-close" type="button" data-close-photo aria-label="关闭实拍解说">×</button>
+        <p class="eyebrow">FIELD NOTES · YAO-TOU</p>
+        <figure>
+          <img class="photo-viewer-image" src="" alt="">
+          <figcaption>
+            <h2 id="photo-title"></h2>
+            <p class="photo-viewer-caption"></p>
+          </figcaption>
+        </figure>
+        <div class="photo-viewer-controls">
+          <button type="button" data-photo-prev aria-label="上一张实拍">←</button>
+          <span class="photo-viewer-count" aria-live="polite"></span>
+          <button type="button" data-photo-next aria-label="下一张实拍">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

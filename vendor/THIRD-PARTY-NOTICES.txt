@@ -1,0 +1,11 @@
+Third-party software bundled locally for the standalone H5.
+
+Swiper 14.5.0
+Project: https://github.com/nolimits4web/swiper
+License: MIT
+The upstream license text is included in swiper-LICENSE.txt.
+
+GSAP 3.15.1
+Project: https://github.com/greensock/GSAP
+License: GreenSock Standard "no charge" license
+Terms: https://gsap.com/standard-license

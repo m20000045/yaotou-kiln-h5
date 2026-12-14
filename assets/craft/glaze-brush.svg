@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480">
+  <defs>
+    <linearGradient id="pot" x1=".1" y1=".05" x2=".85" y2="1">
+      <stop stop-color="#626b5b"/>
+      <stop offset=".3" stop-color="#26332d"/>
+      <stop offset=".72" stop-color="#111815"/>
+      <stop offset="1" stop-color="#4f5c4c"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#bc9660"/>
+      <stop offset="1" stop-color="#7a5839"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" rx="24" fill="#e9ddc9"/>
+  <circle cx="106" cy="105" r="37" fill="#78906c" opacity=".25"/>
+  <path d="M374 137q-5 34-28 62-22 28-17 92 8 94 82 94t82-94q5-64-17-92-22-28-28-62z" fill="url(#pot)" stroke="#514535" stroke-width="8"/>
+  <path d="M396 137q3-28 44-28t44 28v21q-44 16-88 0z" fill="#171c18" stroke="#9d7a4e" stroke-width="7"/>
+  <path d="M398 137q41 13 84 0" fill="none" stroke="#d5bd85" stroke-width="6" stroke-linecap="round"/>
+  <path d="M367 233q27-30 56-4 28 24 55-2m-110 48q28-22 54 1 28 23 57-2m-103 53q25-20 49 1 29 24 58-2" fill="none" stroke="#82937a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M78 105l186 106" stroke="#765338" stroke-width="19" stroke-linecap="round"/>
+  <path d="M78 105l186 106" stroke="#c39b68" stroke-width="5" stroke-linecap="round"/>
+  <path d="M243 198q31-3 47 17l-15 35q-28-7-43-26z" fill="#d3bd8f" stroke="#7f6241" stroke-width="5"/>
+  <path d="M270 236q35 9 56 26 20 16 26 35" fill="none" stroke="url(#glaze)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M347 294q-20 16-5 34m14-23q-12 16 3 28" fill="none" stroke="#bf9559" stroke-width="7" stroke-linecap="round"/>
+  <path d="M55 410h492" stroke="#9d805d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="322" cy="276" r="7" fill="#dab978"/>
+  <circle cx="337" cy="287" r="5" fill="#dab978"/>
+</svg>
